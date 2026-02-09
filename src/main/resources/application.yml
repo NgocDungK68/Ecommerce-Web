@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: sb-ecom
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ecommerce
+    username: postgres
+    password: 123
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+  app:
+    jwtSecret: mySecretKey123912738aopsgjnspkmndfsopkvajoirjg94gf2opfng2moknm
+    jwtExpirationMs: 300000000
+  ecom:
+    app:
+      jwtCookieName: springBootEcom
+
+project:
+  image: images/
+
+stripe:
+  secret:
+    key: 123
+
+image:
+  base:
+    url: https://www.freeiconspng.com/thumbs/no-image-icon/no-image-icon-6.png
+
+frontend:
+  url: http://localhost:5173/
